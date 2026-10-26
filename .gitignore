@@ -8,8 +8,6 @@ fdms-test-credentials.md
 *.pem
 *.p12
 *.pfx
-.env
-.env.*
 
 # personal / business files — never publish
 Goko Consultancy Tax  clearance.pdf
@@ -21,7 +19,6 @@ SIGNS.MD
 /assets/
 
 # editor / OS noise
-.vscode/
 .idea/
 .DS_Store
 Thumbs.db
@@ -42,3 +39,4 @@ productIdea/
 
 # conformance vectors use a public test key; it is not a credential
 !vectors/test-key.pem
+config.bat
