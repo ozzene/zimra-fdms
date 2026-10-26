@@ -33,7 +33,7 @@
     "vectors"
   ],
   "scripts": {
-    "build": "tsc -p tsconfig.json",
+    "build": "node init && tsc -p tsconfig.json",
     "prepublishOnly": "npm test && npm run build",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "tsx --experimental-vm-modules --test test/*.test.ts",
@@ -54,6 +54,8 @@
   "dependencies": {
     "@modelcontextprotocol/server": "^2.0.0",
     "@peculiar/x509": "^1.12.3",
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2",
     "zod": "^4.4.3"
   },
   "devDependencies": {
