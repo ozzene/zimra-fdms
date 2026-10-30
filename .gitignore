@@ -8,8 +8,6 @@ fdms-test-credentials.md
 *.pem
 *.p12
 *.pfx
-.env
-.env.*
 
 # personal / business files — never publish
 Goko Consultancy Tax  clearance.pdf
@@ -21,7 +19,6 @@ SIGNS.MD
 /assets/
 
 # editor / OS noise
-.vscode/
 .idea/
 .DS_Store
 Thumbs.db
@@ -51,3 +48,4 @@ productIdea/
 !.claude/hooks/
 .claude/hooks/*
 !.claude/hooks/cloud-install.sh
+config.bat
